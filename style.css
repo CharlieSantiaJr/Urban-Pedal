@@ -1,0 +1,264 @@
+/* General Styles */
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    background-color: #f2f2f2; /* Light gray background for the body */
+}
+
+/* Header Styles */
+header {
+    background-color: #000; /* Black header */
+    color: #fff; /* White text */
+    position: relative;
+    overflow: hidden;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.navbar .logo {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.navbar nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar nav ul li {
+    margin: 0 15px;
+}
+
+.navbar nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.navbar nav ul li a:hover {
+    color: #aaa; /* Slightly lighter on hover */
+}
+
+/* Video Frame Styles */
+.header-video-container {
+    position: relative;
+}
+
+.header-video {
+    width: 100%;
+    height: auto; /* Adjust height to maintain aspect ratio */
+}
+
+.video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    text-align: center;
+}
+
+/* Hero Section Styles */
+.hero {
+    background-image: url('path/to/your/background-image.jpg'); /* Replace with your background image path */
+    background-size: cover; /* Cover the entire section */
+    background-position: center; /* Center the background image */
+    height: 100vh; /* Full viewport height */
+    display: flex; /* Use flexbox to center content */
+    align-items: center; /* Vertically centers content */
+    justify-content: center; /* Horizontally centers content */
+    color: white; /* Text color */
+    text-align: center; /* Centered text */
+    position: relative; /* Position relative for overlay */
+}
+
+/* Hero Background Animation */
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5); /* Dark overlay */
+    animation: fade 10s infinite; /* Fade animation */
+}
+
+@keyframes fade {
+    0% { opacity: 0.7; }
+    50% { opacity: 1; }
+    100% { opacity: 0.7; }
+}
+
+.hero-content {
+    position: relative; /* Position relative for text */
+    padding: 20px; /* Padding around text */
+    border-radius: 10px; /* Rounded corners for the overlay */
+}
+
+/* Button Styles */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #ff6600; /* Button color */
+    color: #fff; /* Button text color */
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s, box-shadow 0.3s; /* Add transition for box-shadow */
+    box-shadow: 0 0 10px rgba(255, 102, 0, 0.5); /* Glowing effect */
+}
+
+.btn:hover {
+    background-color: #cc5200; /* Darker shade on hover */
+    box-shadow: 0 0 20px rgba(255, 102, 0, 0.8); /* Stronger glow on hover */
+}
+
+/* Shop Section Styles */
+.shop {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.bike-selection {
+    margin: 20px 0;
+}
+
+.bike-selection label {
+    margin-right: 15px;
+}
+
+.product-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.product {
+    background-color: #f9f9f9; /* Light gray background for product cards */
+    border: 1px solid #ddd; /* Gray border */
+    border-radius: 5px;
+    margin: 10px;
+    padding: 15px;
+    width: calc(20% - 40px); /* Adjust for five items per row with margin */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s; /* Add transition for box-shadow */
+}
+
+.product img {
+    max-width: 100%;
+    height: auto;
+}
+
+.product h3 {
+    margin: 10px 0 5px 0;
+}
+
+.product p {
+    margin: 5px 0;
+}
+
+.product:hover {
+    transform: scale(1.05); /* Scale up on hover */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Stronger shadow on hover */
+}
+
+/* About Us Section Styles */
+.about {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #f9f9f9; /* Light background for contrast */
+}
+
+.about-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px; /* Rounded corners for the image */
+    margin-bottom: 20px; /* Spacing below the image */
+}
+
+.about p {
+    margin: 10px 0; /* Spacing between paragraphs */
+    line-height: 1.6; /* Improved readability */
+}
+
+.values-list {
+    list-style-type: none; /* Remove default list styles */
+    padding: 0; /* Remove padding */
+    text-align: center; /* Align text to the left */
+    margin-top: 20px; /* Space above the list */
+}
+
+.values-list li {
+    margin-bottom: 10px; /* Space between list items */
+}
+
+/* Community Section Styles */
+.community {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* Contact Section Styles */
+.contact {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.contact form {
+    display: inline-block;
+    text-align: left;
+}
+
+.contact label {
+    display: block;
+    margin: 10px 0 5px;
+}
+
+.contact input,
+.contact textarea {
+    width: 300px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.contact button {
+    padding: 10px 20px;
+    background-color: #000; /* Black button */
+    color: #fff; /* White text */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.contact button:hover {
+    background-color: #333; /* Darker on hover */
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+    .product {
+        width: calc(50% - 40px); /* Two items per row on smaller screens */
+    }
+}
+
+@media (max-width: 480px) {
+    .product {
+        width: 100%; /* Full width on very small screens */
+    }
+}

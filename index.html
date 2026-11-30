@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Pedal Bike Shop</title>                                                                                                                 
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="navbar">
+            <div class="logo">URBAN PEDAL</div>
+            <nav>
+                <ul>
+                    <li><a href="#home"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="#shop"><i class="fas fa-bicycle"></i> Shop</a></li>
+                    <li><a href="#about"><i class="fas fa-info-circle"></i> About Us</a></li>
+                    <li><a href="#community"><i class="fas fa-users"></i> Community</a></li>
+                    <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <!-- Video Frame Section with Overlay -->
+        <div class="header-video-container">
+            <video class="header-video" controls autoplay muted loop>
+                <source src="video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="video-overlay">
+                <h1>URBAN PEDAL</h1>
+                <p>Explore the city with our premium bikes</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1>Find Your Perfect Ride</h1>
+        <p>Explore the city with our premium bikes</p>
+        <a href="#shop" class="btn">Shop Now</a>
+    </div>
+</section>
+
+    
+
+    <!-- Shop Section -->
+<section id="shop" class="shop">
+    <h2>Our Bikes</h2>
+    <div class="bike-selection">
+        <label><input type="radio" name="bike-type" value="city" checked> City Bikes</label>
+        <label><input type="radio" name="bike-type" value="mountain"> Mountain Bikes</label>
+        <label><input type="radio" name="bike-type" value="electric"> Electric Bikes</label>
+    </div>
+    <div class="product-container">
+        <!-- City Bikes -->
+        <div class="product" data-type="city">
+            <img src="citybike1.png" alt="City Bike 1">
+            <h3>City Bike 1</h3>
+            <p>₱27,000</p>
+            <p>Perfect for urban commuting</p>
+        </div>
+        <div class="product" data-type="city">
+            <img src="citybike2.png" alt="City Bike 2">
+            <h3>City Bike 2</h3>
+            <p>₱30,000</p>
+            <p>Stylish and lightweight</p>
+        </div>
+        <div class="product" data-type="city">
+            <img src="citybike3.png" alt="City Bike 3">
+            <h3>City Bike 3</h3>
+            <p>₱32,000</p>
+            <p>Designed for comfort</p>
+        </div>
+        <div class="product" data-type="city">
+            <img src="citybike4.png" alt="City Bike 4">
+            <h3>City Bike 4</h3>
+            <p>₱25,000</p>
+            <p>Equipped with racks</p>
+        </div>
+        <div class="product" data-type="city">
+            <img src="citybike5.png" alt="City Bike 5">
+            <h3>City Bike 5</h3>
+            <p>₱28,500</p>
+            <p>Perfect for long rides</p>
+        </div>
+
+        <!-- Mountain Bikes -->
+        <div class="product" data-type="mountain">
+            <img src="mountainbike1.png" alt="Mountain Bike 1">
+            <h3>Mountain Bike 1</h3>
+            <p>₱36,000</p>
+            <p>Ready for tough terrains</p>
+        </div>
+        <div class="product" data-type="mountain">
+            <img src="mountainbike2.png" alt="Mountain Bike 2">
+            <h3>Mountain Bike 2</h3>
+            <p>₱40,000</p>
+            <p>Durable and robust</p>
+        </div>
+        <div class="product" data-type="mountain">
+            <img src="mountainbike3.png" alt="Mountain Bike 3">
+            <h3>Mountain Bike 3</h3>
+            <p>₱38,500</p>
+            <p>Great for downhill riding</p>
+        </div>
+        <div class="product" data-type="mountain">
+            <img src="mountainbike4.png" alt="Mountain Bike 4">
+            <h3>Mountain Bike 4</h3>
+            <p>₱35,000</p>
+            <p>All-terrain capabilities</p>
+        </div>
+        <div class="product" data-type="mountain">
+            <img src="mountainbike5.png" alt="Mountain Bike 5">
+            <h3>Mountain Bike 5</h3>
+            <p>₱42,000</p>
+            <p>Lightweight yet sturdy</p>
+        </div>
+
+        <!-- Electric Bikes -->
+        <div class="product" data-type="electric">
+            <img src="electricbike1.png" alt="Electric Bike 1">
+            <h3>Electric Bike 1</h3>
+            <p>₱45,000</p>
+            <p>Extra boost for your rides</p>
+        </div>
+        <div class="product" data-type="electric">
+            <img src="electricbike2.png" alt="Electric Bike 2">
+            <h3>Electric Bike 2</h3>
+            <p>₱50,000</p>
+            <p>Long battery life</p>
+        </div>
+        <div class="product" data-type="electric">
+            <img src="electricbike3.png" alt="Electric Bike 3">
+            <h3>Electric Bike 3</h3>
+            <p>₱48,000</p>
+            <p>Perfect for commuters</p>
+        </div>
+        <div class="product" data-type="electric">
+            <img src="electricbike4.png" alt="Electric Bike 4">
+            <h3>Electric Bike 4</h3>
+            <p>₱52,500</p>
+            <p>Fast and efficient</p>
+        </div>
+        <div class="product" data-type="electric">
+            <img src="electricbike5.png" alt="Electric Bike 5">
+            <h3>Electric Bike 5</h3>
+            <p>₱55,000</p>
+            <p>Smart technology integration</p>
+        </div>
+    </div>
+</section>
+
+
+    <script>
+        // Function to show/hide products based on selected bike type
+        document.addEventListener('DOMContentLoaded', function() {
+            const bikeSelection = document.querySelectorAll('input[name="bike-type"]');
+            const products = document.querySelectorAll('.product');
+
+            bikeSelection.forEach(bike => {
+                bike.addEventListener('change', function() {
+                    const selectedBikeType = this.value;
+
+                    products.forEach(product => {
+                        if (product.getAttribute('data-type') === selectedBikeType) {
+                            product.style.display = 'block'; // Show the product
+                        } else {
+                            product.style.display = 'none'; // Hide the product
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+
+    <!-- About Us Section -->
+    <section id="about" class="about">
+        <h1>ABOUT URBAN PEDAL</h1>
+        <h3> Mission</h3>
+        <p>To empower urban commuters and adventure seekers by providing innovative, high-quality bicycles that cater to diverse riding styles. Urban Pedal is committed to promoting sustainable and healthy lifestyles by making cycling accessible, enjoyable, and a preferred mode of transportation and recreation.</p>
+        <h3> Vision</h3>
+        <p>To be the leading brand in the Philippines for versatile and eco-friendly biking solutions. Urban Pedal envisions a community where cycling is embraced as a way of life, contributing to healthier individuals, greener cities, and thrilling adventures across various terrains.</p>
+        <h3 style="text-align: center;">Values</h3>
+        <ul class="values-list" style="text-align: center;">
+            <li><strong>Quality:</strong> We only sell bikes that meet our high standards.</li>
+            <li><strong>Community:</strong> We believe in supporting local events and initiatives.</li>
+            <li><strong>Sustainability:</strong> We are committed to eco-friendly practices.</li>
+        </ul>
+    </section>
+
+    <!-- Community Section -->
+    <section id="community" class="community">
+        <h2>Join Our Community</h2>
+        <p>Follow us on social media and participate in our events to connect with fellow biking enthusiasts!</p>
+        <div class="social-media">
+            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Urban Pedal Bike Shop | All Rights Reserved</p>
+    </footer>
+</body>
+</html>
